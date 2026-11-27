@@ -1,0 +1,1 @@
+{"project":{"name":"BeckhoffLearning","platform":"TwinCAT OS (x64)","created":"2026-11-27T18:36:47"},"components":[{"name":"TcIo","type":1},{"name":"TcPlc30","type":1},{"name":"TcRTime","type":1},{"name":"TcRtsObjects","type":1}],"references":[],"sub_projects":[{"name":"SmartConveyorPLC","file":"Plc/Port_851.json"}]}

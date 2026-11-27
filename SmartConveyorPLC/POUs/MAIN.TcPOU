@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="MAIN" Id="{fabc2019-c036-4903-a51c-49b796fc040a}" SpecialFunc="None">
+    <Declaration><![CDATA[PROGRAM MAIN
+
+VAR
+    bStartCommand : BOOL;
+    bStopCommand  : BOOL;
+
+    fbMotorControl : FB_MotorControl;
+
+    bMotorRunning : BOOL;
+END_VAR]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[fbMotorControl(
+    StartCommand := bStartCommand,
+    StopCommand  := bStopCommand
+);
+
+bMotorRunning := fbMotorControl.MotorRunning;]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>

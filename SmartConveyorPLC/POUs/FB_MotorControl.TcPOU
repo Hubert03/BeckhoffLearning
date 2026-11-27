@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TcPlcObject Version="1.1.0.1">
+  <POU Name="FB_MotorControl" Id="{56483eaa-2987-48b0-8e84-124fd79d882d}" SpecialFunc="None">
+    <Declaration><![CDATA[FUNCTION_BLOCK FB_MotorControl
+
+VAR_INPUT
+    StartCommand : BOOL;
+    StopCommand  : BOOL;
+END_VAR
+
+VAR_OUTPUT
+    MotorRunning : BOOL;
+END_VAR]]></Declaration>
+    <Implementation>
+      <ST><![CDATA[IF StopCommand THEN
+	MotorRunning := FALSE;
+ELSIF StartCommand THEN
+	MotorRunning := TRUE;
+END_IF]]></ST>
+    </Implementation>
+  </POU>
+</TcPlcObject>
